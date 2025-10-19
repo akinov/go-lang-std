@@ -322,7 +322,7 @@ func TestCreateTodo(t *testing.T) {
    ```bash
    # macOS
    xcode-select --install
-   
+
    # Linux
    sudo apt-get install build-essential
    ```
@@ -338,7 +338,7 @@ func TestCreateTodo(t *testing.T) {
    ```bash
    # プロセスを確認
    lsof -i :8080
-   
+
    # または main.go の Addr を変更
    Addr: ":8081"
    ```
